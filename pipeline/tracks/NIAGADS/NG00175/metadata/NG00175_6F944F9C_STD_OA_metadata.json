@@ -48,8 +48,8 @@
 		],
 		"neuropathology": [
 			{
-				"term": "Hippocampal sclerosis",
-				"curie": "HP:0033715"
+				"term": "hippocampal sclerosis of aging",
+				"curie": "MONDO:0005544"
 			}
 		],
 		"population": [
@@ -61,7 +61,7 @@
 	},
 	"study_diagnosis": [
 		{
-			"phenotype": ["Hippocampal sclerosis"],
+			"phenotype": ["hippocampal sclerosis of aging"],
 			"num_cases": 751,
 			"num_controls": 6413
 		}

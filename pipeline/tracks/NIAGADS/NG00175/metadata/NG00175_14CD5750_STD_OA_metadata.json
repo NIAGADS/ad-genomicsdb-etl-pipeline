@@ -48,8 +48,8 @@
 		],
 		"neuropathology": [
 			{
-				"curie": "HP:0011970",
-				"term": "Cerebral amyloid angiopathy"
+				"curie": "MONDO:0005620",
+				"term": "cerebral amyloid angiopathy"
 			}
 		],
 		"population": [
@@ -61,7 +61,7 @@
 	},
 	"study_diagnosis": [
 		{
-			"phenotype": ["Cerebral amyloid angiopathy"],
+			"phenotype": ["cerebral amyloid angiopathy"],
 			"num_cases": 7381
 		}
 	],

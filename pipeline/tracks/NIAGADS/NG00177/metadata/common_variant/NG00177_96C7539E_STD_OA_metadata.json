@@ -49,8 +49,8 @@
 		"race": [{ "curie": "NCIT:C104495", "term": "Other Race" }],
 		"disease": [
 			{
-				"term": "Alzheimer's disease",
-				"curie": "DOID:10652"
+				"term": "Alzheimer disease",
+				"curie": "MONDO:0004975"
 			}
 		],
 		"ethnicity": [
@@ -69,7 +69,7 @@
 	"study_diagnosis": [
 		{
 			"phenotype": [
-				"Alzheimer's disease"
+				"Alzheimer disease"
 			],
 			"num_cases": 3112,
 			"num_controls": 5787

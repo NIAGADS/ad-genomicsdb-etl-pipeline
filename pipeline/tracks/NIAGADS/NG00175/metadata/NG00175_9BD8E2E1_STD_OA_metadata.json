@@ -48,8 +48,8 @@
 		],
 		"neuropathology": [
 			{
-				"curie": "HP:0002621",
-				"term": "Atherosclerosis"
+				"curie": "MONDO:0005311",
+				"term": "atherosclerosis"
 			}
 		],
 		"population": [
@@ -61,7 +61,7 @@
 	},
 	"study_diagnosis": [
 		{
-			"phenotype": ["Atherosclerosis"],
+			"phenotype": ["atherosclerosis"],
 			"num_cases": 7340
 		}
 	],

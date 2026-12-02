@@ -50,7 +50,7 @@
 		"disease": [
 			{ "term": "mild cognitive impairment", "curie": "DOID:0080832" },
 
-			{ "term": "dementia", "curie": "DOID:1307" }
+			{ "term": "dementia", "curie": "MONDO:0001627" }
 		],
 		"clinical_status": [
 			{

@@ -68,8 +68,8 @@
 	"participant_phenotypes": {
 		"disease": [
 			{
-				"term": "Alzheimer's disease",
-				"curie": "DOID:10652"
+				"term": "Alzheimer disease",
+				"curie": "MONDO:0004975"
 			}
 		],
 		"ethnicity": [
@@ -94,7 +94,7 @@
 	"study_diagnosis": [
 		{
 			"phenotype": [
-				"Alzheimer's disease"
+				"Alzheimer disease"
 			],
 			"num_cases": 17839,
 			"num_controls": 19543

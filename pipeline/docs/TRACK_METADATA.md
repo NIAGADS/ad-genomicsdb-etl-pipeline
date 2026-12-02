@@ -14,30 +14,32 @@ Each string in `study_diagnosis.phenotype` must exactly match an existing `term`
 
 ## Disease
 
-Prefer DOID or MONDO for disease terms.
+Prefer MONDO for disease terms.
 
 | Term | CURIE |
 | --- | --- |
-| Alzheimer's disease | `DOID:10652` |
-| dementia | `DOID:1307` |
+| Alzheimer disease | `MONDO:0004975` |
+| dementia | `MONDO:0001627` |
 | mild cognitive impairment | `DOID:0080832` |
 | Progressive supranuclear palsy | `MONDO:0019037` |
+| Parkinson disease | `MONDO:0005180` |
+| Lewy body dementia | `MONDO:0007488` |
 
 ## Neuropathology
 
-Prefer the Human Phenotype Ontology (`HP`) for neuropathology terms. If not available, mappings from MONDO, DOID, or SYMP.  Alternatively, curate single or custom terms in the NIAGADS ontology as needed.
+Prefer MONDO or the Human Phenotype Ontology (`HP`) for neuropathology terms. If not available, mappings from DOID or SYMP.  Alternatively, curate single or custom terms in the NIAGADS ontology as needed.
 
 | Term | CURIE |
 | --- | --- |
 | amyloid-beta plaques | `NIAGADS:0000070` |
-| Arteriolosclerosis | `MONDO:0006658` |
-| Atherosclerosis | `HP:0002621` |
+| LATE-NC | `UMLS:C5772801` |
 | Braak Stages | `NIAGADS:0000025` |
 | CERAD score | `NIAGADS:0000026` |
-| Cerebral amyloid angiopathy | `HP:0011970` |
-| Hippocampal sclerosis | `HP:0033715` |
-| LATE-NC | `UMLS:C5772801` |
 | Lewy body | `HP:0100315` |
+| hippocampal sclerosis of aging | `MONDO:0005544` |
+| cerebral amyloid angiopathy | `MONDO:0005620` |
+| atherosclerosis | `MONDO:0005311` |
+| Arteriolosclerosis | `MONDO:0006658` |
 | vascular brain injury | `MONDO:0005621` |
 
 ## Ethnicity
