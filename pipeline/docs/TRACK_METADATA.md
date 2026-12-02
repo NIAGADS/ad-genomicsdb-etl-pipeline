@@ -1,6 +1,6 @@
 # Dataset metadata conventions
 
-These rules cover JSON metadata under `pipeline/datasets/`. The term tables reflect the current files as of 2026-10-05. They describe current assignments; they are not an independent validation of every ontology mapping. Blank placeholder terms are omitted from the tables.
+These rules cover JSON metadata under `pipeline/tracks/`. The term tables reflect the current files as of 2026-10-05. They describe current assignments; they are not an independent validation of every ontology mapping. Blank placeholder terms are omitted from the tables.
 
 The sections below identify preferred ontology sources for participant phenotypes, covariates, and data categories and list the terms and CURIEs currently used in the metadata. This list is not necessarily kept up to date.
 
@@ -14,16 +14,18 @@ Each string in `study_diagnosis.phenotype` must exactly match an existing `term`
 
 ## Disease
 
-Prefer MONDO for disease terms.
+Prefer MONDO for disease terms. If not available, mappings from HP or DOID acceptable.  Alternatively, curate single or custom terms in the NIAGADS ontology as needed.
 
 | Term | CURIE |
 | --- | --- |
 | Alzheimer disease | `MONDO:0004975` |
 | dementia | `MONDO:0001627` |
 | mild cognitive impairment | `DOID:0080832` |
-| Progressive supranuclear palsy | `MONDO:0019037` |
+| progressive supranuclear palsy | `MONDO:0019037` |
 | Parkinson disease | `MONDO:0005180` |
 | Lewy body dementia | `MONDO:0007488` |
+| frontotemporal dementia | `MONDO:0017276` |
+| Vascular dementia | `MONDO:0004648` |
 
 ## Neuropathology
 
@@ -41,6 +43,8 @@ Prefer MONDO or the Human Phenotype Ontology (`HP`) for neuropathology terms. If
 | atherosclerosis | `MONDO:0005311` |
 | Arteriolosclerosis | `MONDO:0006658` |
 | vascular brain injury | `MONDO:0005621` |
+| neurofibrillary tangles | `HP:0002185` |
+| neuritic plaques | `HP:0100256` |
 
 ## Ethnicity
 
@@ -130,6 +134,7 @@ Prefer the Human Phenotype Ontology (`HP`) or Symptom Ontology (`SYMP`) for clin
 | Indifference to social norms | `HP:5200124` |
 | Irritability | `HP:0000737` |
 | nighttime behavioral disturbance | `NIAGADS:0000071` |
+| Psychosis | `HP:0000709` |
 
 ## Derived phenotype
 
